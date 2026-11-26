@@ -86,10 +86,11 @@ class EnfermedadDiagnosticada <<entity>> {
   + NombreEnfermedad
 }
 
-class PruebaRealizada <<entity>> {
+class Prueba <<entity>> {
   + Nombre
   + FechaHora
   + Resultado
+  + Realizada : boolean
 }
 
 
@@ -105,7 +106,7 @@ AtencionSanitaria <|-- Ingreso
 
 
 ' Estructura laboral
-Empleado "*" -- "1..*" Centro : TrabajaEn
+Empleado "*" -- "1" Centro : TrabajaEn
 
 ' Atención sanitaria (Citas e Ingresos)
 Paciente "1" -- "0..*" AtencionSanitaria : Recibe
