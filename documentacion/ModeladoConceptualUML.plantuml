@@ -2,130 +2,149 @@
 skinparam classAttributeIconSize 0
 
 
+enum TipoCentro <<enum>> {
+  Hospital
+  CentroMedicoDia
+}
+
+enum EstadoCita <<enum>> {
+  Pendiente
+  Realizada
+  Cancelada
+}
+
+enum Especialidad <<enum>> {
+  MedicinaGeneral
+  Cardiologia
+  Traumatologia
+  Pediatria
+  Dermatologia
+}
+
+
 class Centro <<entity>> {
   + Nombre
   + Localidad
   + Provincia
+  + Tipo: TipoCentro
 }
 
-class Usuario <<entity>> {
+abstract class Usuario <<entity>> {
   + Nombre
   + Apellidos
   + DNI
   + Domicilio
-  + email
-  + contraseña
-  + fechaNacimiento
-  + cuentaBancaria
+  + Email
+  + Contrasena
+  + FechaNacimiento
+}
+
+abstract class Empleado <<entity>> {
+  + CuentaBancaria
 }
 
 class Medico <<entity>> {
   + NumeroColegiado
-  + Departamento
+  + Especialidad: Especialidad
 }
-
-class Agenda <<entity>> {
-  + FechaHora
-  + NumeroHabitacion
-}
-
-enum EstadoCita <<enum>> {
-  + Pendiente
-  + Realizada
-  + Cancelada
-}
-
 
 class Enfermero <<entity>> {
   + NumeroColegiado
 }
 
-class Administrativos <<entity>> {
+class Administrativo <<entity>> {
 }
 
 class Paciente <<entity>> {
-  + FechaDefunción
-  + CompañiaSeguro
+  + FechaDefuncion
+  + CompaniaSeguro
   + NumeroPoliza
   + GrupoSanguineo
   + Peso
   + Estatura
-  + Género
+  + Genero
   + Alergias
 }
 
-
-
-class Cita <<entity>> {
-  + Departamento
-  + EstadoCita: EstadoCita
+abstract class AtencionSanitaria <<entity>> {
+  + FechaHora
 }
 
+class Cita <<entity>> {
+  + Especialidad: Especialidad
+  + EstadoCita: EstadoCita
+  + Consulta
+}
 
 class Ingreso <<entity>> {
   + DiaHoraAlta
   + Observacion
+  + NumeroHabitacion
 }
 
-class EnfermedadesDiagnosticadas <<entity>> {
+class EnfermedadDiagnosticada <<entity>> {
   + NombreEnfermedad
 }
 
-class PruebasRealizadas <<entity>> {
+class PruebaRealizada <<entity>> {
   + Nombre
-  + FechaHora 
+  + FechaHora
+  + Resultado
 }
 
 
-'Relaciones
+Usuario <|-- Paciente
+Usuario <|-- Empleado
 
-Usuario ^-- Medico
-Usuario ^-- Paciente
-Usuario ^-- Enfermero
-Usuario ^-- Administrativos
+Empleado <|-- Medico
+Empleado <|-- Enfermero
+Empleado <|-- Administrativo
 
-Agenda ^-- Cita
-Agenda ^-- Ingreso
-
-
-
-Medico "*" -- "*" Paciente : EsAtendido
+AtencionSanitaria <|-- Cita
+AtencionSanitaria <|-- Ingreso
 
 
+' Estructura laboral
+Empleado "*" -- "1..*" Centro : TrabajaEn
 
-Enfermero "0..*" -- "*" Medico : Apoya
-Administrativos "*" -- "*" Enfermero : Administra
-Administrativos "*" -- "*" Medico : Administra
-Administrativos "*" -- "*" Paciente : Administra
+' Atención sanitaria (Citas e Ingresos)
+Paciente "1" -- "0..*" AtencionSanitaria : Recibe
+Medico "1" -- "0..*" AtencionSanitaria : Atiende
+Enfermero "0..1" -- "0..*" AtencionSanitaria : Asiste
+Administrativo "0..1" -- "0..*" AtencionSanitaria : Gestiona
+Centro "1" -- "0..*" AtencionSanitaria : SeRealizaEn
 
-Paciente *-- EnfermedadesDiagnosticadas
-Paciente *-- PruebasRealizadas
-(Medico, Paciente) .. Agenda
+' Historial: Enfermedades y Pruebas
+Paciente "1" *-- "0..*" EnfermedadDiagnosticada
+Paciente "1" *-- "0..*" PruebaRealizada
+
+AtencionSanitaria "1" -- "0..*" EnfermedadDiagnosticada : SeDiagnostica
+AtencionSanitaria "0..1" -- "0..*" PruebaRealizada : SeRealiza
+
+Medico "1" -- "0..*" PruebaRealizada : Solicita
+Enfermero "0..1" -- "0..*" PruebaRealizada : Realiza
 
 
-Administrativos "*" -- "*" Agenda : Administra
-Centro "*" -- "*" Agenda : SeRealizaEn
 
-
-
-Usuario "*" -- "*" Centro : PerteneceA
-
-note top of Agenda
-  RN2: Solo está permitido que un paciente 
-  pueda tener como máximo tres citas 
-  agendadas en su perfil.
-
+note left of PruebaRealizada
+  RN1: Si un paciente fallece, el historial de pruebas
+  se borra después de 2 años por políticas de la empresa.
 end note
 
-note top of Agenda
-  RN3: Máximo de un periodo de 3 meses de antelación
-   para una cita asignada por parte de un cliente
+note bottom of Cita
+  RN2: Un paciente puede tener como máximo
+  tres citas en estado Pendiente.
+  --
+  RN3: Antelación máxima de 3 meses para
+  una cita solicitada por un paciente.
+  --
+  RN4: Una cita de especialidad X solo puede ser
+  atendida por un médico de la misma especialidad.
 end note
 
-note left of PruebasRealizadas
-  RN1: Si un paciente fallece, que el historial de pruebas
-   se borre después de 2 años debido a políticas de la empresa
-
+note bottom of Ingreso
+  RN5: Un ingreso solo puede realizarse en un
+  Centro de tipo Hospital.
 end note
 
 @enduml
