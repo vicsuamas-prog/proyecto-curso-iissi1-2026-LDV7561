@@ -324,7 +324,7 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 
 ### 5.1. Diagramas de clases UML
 
-<img width="1258" height="1070" alt="image" src="https://github.com/user-attachments/assets/e2171432-f9f1-4494-b8af-8cd78605ff7d" />
+<img width="943" height="867" alt="image" src="https://github.com/user-attachments/assets/ab77cedc-a373-491a-89fb-4318ea595616" />
 
 
 ### 5.2. Escenarios de prueba
