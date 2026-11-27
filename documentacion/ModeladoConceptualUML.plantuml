@@ -27,8 +27,8 @@ skinparam note {
 }
 
 skinparam arrow {
-  Color #000000
-  FontColor #73777e
+  Color #46bdc6
+  FontColor #8e949e
 }
 
 
