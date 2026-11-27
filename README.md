@@ -324,7 +324,7 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 
 ### 5.1. Diagramas de clases UML
 
- ![DiagramaUMLModeladoConceptual](./imagenes/ModeladoConceptualUML.svg)
+ ![DiagramaUMLModeladoConceptual](./imagenes/ModeladoConceptualUML.svg) 
 
 
 ### 5.2. Escenarios de prueba
