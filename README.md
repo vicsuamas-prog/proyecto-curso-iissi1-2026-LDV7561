@@ -360,68 +360,7 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 
 ## 7. Modelo relacional en 3FN
 
-Usuarios(usuarioId,nombre,apellidos,dni,domicilio,email,contraseña,fechaNacimiento)
-        PK(usuarioId)
-        AK(dni)
-
-Centros(centroId,nombre,localidad,provincia,tipoCentro)
-        PK(centroId)
-        AK(nombre)
-
-Pacientes(usuarioId,fechaDefuncion,companiaSeguro,numeroPoliza,grupoSanguineo,peso,estatura,genero,alergias)
-        PK(usuarioId)
-        FK(usuarioId)/ Usuarios
-
-Empleados(usuarioId,centroId,cuentaBancaria)
-        PK(usuarioId)
-        FK(centroId) / Centros
-        FK(usuarioId) / Empleados
-
-Enfermeros(usuarioId,numeroColegiado)
-        PK(usuarioId)
-        FK(usuarioId) / Empleados
-
-Medicos(usuarioId,numeroColegiado,especialidad)
-        PK(usuarioId)
-        FK(usuarioId) / Empleados
-Administrativos(usuarioId)
-        PK(usuarioId)
-        FK(usuarioId) / Empleados
-
-EnfermedadesDiagnosticadas(enfermedadDiagnosticadaId,nombreEnfermedad,pacienteId,atencionSanitariaId)
-        PK(enfermedadDiagnosticadaId)
-        FK(pacienteId) / Pacientes(usuarioId)
-        FK(atencionSanitariaId) / AtencionesSanitarias
-
-Pruebas(pruebaId,nombre,fechaHora,resultado,pacienteId,medicoId,enfermeroId,atencionSanitariaId)
-        PK(pruebaId)
-        AK(pacienteId,nombre,fechaHora) 
-        FK(pacienteId) / Pacientes(usuarioId)
-        FK(medicoId) / Medicos(usuarioId)
-        FK(enfermeroId) / Enfermeros(usuarioId)
-        FK(atencionSanitariaId) / AtencionesSanitarias
-
-
-AtencionesSanitarias(atencionSanitariaId,fechaHora,medicoId,enfermeroId,pacienteId,administrativoId,centroId)
-        PK(atencionSanitariaId)
-        AK(pacienteId,fechaHora) 
-        FK(medicoId) / Medicos(usuarioId)
-        FK(enfermeroId) / Enfermeros(usuarioId)
-        FK(pacienteId) / Pacientes(usuarioId)
-        FK(administrativoId) / Administrativos(usuarioId)
-        FK(centroId) / Centros
-        
-
-Ingreso(ingresoId,diaHoraAlta,observacion,numeroHabitacion,atencionSanitariaId)
-        PK(ingresoId)
-        AK(atencionSanitariaId)
-        FK(atencionSanitariaId) / AtencionesSanitarias
-
-Cita(citaId,especialidad,estadoCita,consulta,atencionSanitariaId)
-        PK(citaId)
-        AK(atencionSanitariaId)
-        FK(atencionSanitariaId) / AtencionesSanitarias
-
+![DiagramaModeladoRelacional](./imagenes/ModeladoRelacionla.svg)
 
 
 

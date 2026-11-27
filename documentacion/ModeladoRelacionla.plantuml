@@ -1,0 +1,44 @@
+@startuml
+
+skinparam shadowing false
+skinparam nodesep 45
+skinparam ranksep 25
+skinparam rectangle {
+  BackgroundColor #46bdc6
+  BorderColor #000000
+  FontColor #c0f8ff
+}
+
+' Columna izquierda
+rectangle "**Usuarios**(usuarioId, nombre, apellidos, dni, domicilio, email, contraseña, fechaNacimiento)\n\tPK(usuarioId)\n\tAK(dni)" as U
+rectangle "**Centros**(centroId, nombre, localidad, provincia, tipoCentro)\n\tPK(centroId)\n\tAK(nombre)" as C
+rectangle "**Pacientes**(usuarioId, fechaDefuncion, companiaSeguro, numeroPoliza, grupoSanguineo, peso, estatura, genero, alergias)\n\tPK(usuarioId)\n\tFK(usuarioId) / Usuarios" as P
+rectangle "**Empleados**(usuarioId, centroId, cuentaBancaria)\n\tPK(usuarioId)\n\tFK(centroId) / Centros\n\tFK(usuarioId) / Empleados" as EMP
+rectangle "**Enfermeros**(usuarioId, numeroColegiado)\n\tPK(usuarioId)\n\tFK(usuarioId) / Empleados" as ENF
+rectangle "**Medicos**(usuarioId, numeroColegiado, especialidad)\n\tPK(usuarioId)\n\tFK(usuarioId) / Empleados" as MED
+rectangle "**Administrativos**(usuarioId)\n\tPK(usuarioId)\n\tFK(usuarioId) / Empleados" as ADM
+
+' Columna derecha
+rectangle "**AtencionesSanitarias**(atencionSanitariaId, fechaHora, medicoId, enfermeroId, pacienteId, administrativoId, centroId)\n\tPK(atencionSanitariaId)\n\tAK(pacienteId, fechaHora)\n\tFK(medicoId) / Medicos(usuarioId)\n\tFK(enfermeroId) / Enfermeros(usuarioId)\n\tFK(pacienteId) / Pacientes(usuarioId)\n\tFK(administrativoId) / Administrativos(usuarioId)\n\tFK(centroId) / Centros" as AT
+rectangle "**EnfermedadesDiagnosticadas**(enfermedadDiagnosticadaId, nombreEnfermedad, pacienteId, atencionSanitariaId)\n\tPK(enfermedadDiagnosticadaId)\n\tFK(pacienteId) / Pacientes(usuarioId)\n\tFK(atencionSanitariaId) / AtencionesSanitarias" as ED
+rectangle "**Pruebas**(pruebaId, nombre, fechaHora, resultado, pacienteId, medicoId, enfermeroId, atencionSanitariaId)\n\tPK(pruebaId)\n\tAK(pacienteId, nombre, fechaHora)\n\tFK(pacienteId) / Pacientes(usuarioId)\n\tFK(medicoId) / Medicos(usuarioId)\n\tFK(enfermeroId) / Enfermeros(usuarioId)\n\tFK(atencionSanitariaId) / AtencionesSanitarias" as PR
+rectangle "**Ingreso**(ingresoId, diaHoraAlta, observacion, numeroHabitacion, atencionSanitariaId)\n\tPK(ingresoId)\n\tAK(atencionSanitariaId)\n\tFK(atencionSanitariaId) / AtencionesSanitarias" as ING
+rectangle "**Cita**(citaId, especialidad, estadoCita, consulta, atencionSanitariaId)\n\tPK(citaId)\n\tAK(atencionSanitariaId)\n\tFK(atencionSanitariaId) / AtencionesSanitarias" as CIT
+
+'Columna izquierda
+U -[hidden]down- C
+C -[hidden]down- P
+P -[hidden]down- EMP
+EMP -[hidden]down- ENF
+ENF -[hidden]down- MED
+MED -[hidden]down- ADM
+
+'Columna derecha
+AT -[hidden]down- ED
+ED -[hidden]down- PR
+PR -[hidden]down- ING
+ING -[hidden]down- CIT
+
+'Posicion
+AT -[hidden]right- U
+@enduml
