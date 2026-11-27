@@ -1,5 +1,35 @@
 @startuml
-skinparam classAttributeIconSize 0
+
+hide circle
+skinparam shadowing false
+
+skinparam class {
+  BackgroundColor #c0f8ff
+  HeaderBackgroundColor #46bdc6
+  BorderColor #000000
+  FontColor #000000
+  AttributeFontColor #73777e
+  StereotypeFontColor #000000
+}
+
+skinparam enum {
+  BackgroundColor #7df1ff
+  HeaderBackgroundColor #46bdc6
+  BorderColor #000000
+  FontColor #000000
+  AttributeFontColor #73777e
+}
+
+skinparam note {
+  BackgroundColor #7df1ff
+  BorderColor #000000
+  FontColor #000000
+}
+
+skinparam arrow {
+  Color #000000
+  FontColor #73777e
+}
 
 
 enum TipoCentro <<enum>> {
@@ -98,7 +128,7 @@ Usuario <|-- Paciente
 Usuario <|-- Empleado
 
 Empleado <|-- Medico
-Empleado <|-- Enfermero
+Empleado <|-right- Enfermero
 Empleado <|-- Administrativo
 
 AtencionSanitaria <|-- Cita
@@ -116,18 +146,18 @@ Administrativo "0..1" -- "0..*" AtencionSanitaria : Gestiona
 Centro "1" -- "0..*" AtencionSanitaria : SeRealizaEn
 
 ' Historial: Enfermedades y Pruebas
-Paciente "1" *-- "0..*" EnfermedadDiagnosticada
-Paciente "1" *-- "0..*" PruebaRealizada
+Paciente "1" *-right- "0..*" EnfermedadDiagnosticada
+Paciente "1" *-down- "0..*" Prueba
 
 AtencionSanitaria "1" -- "0..*" EnfermedadDiagnosticada : SeDiagnostica
-AtencionSanitaria "0..1" -- "0..*" PruebaRealizada : SeRealiza
+AtencionSanitaria "0..1" -- "0..*" Prueba : SeRealiza
 
-Medico "1" -- "0..*" PruebaRealizada : Solicita
-Enfermero "0..1" -- "0..*" PruebaRealizada : Realiza
+Medico "1" -- "0..*" Prueba : Solicita
+Enfermero "0..1" -- "0..*" Prueba : Realiza
 
 
 
-note left of PruebaRealizada
+note bottom of Prueba
   RN1: Si un paciente fallece, el historial de pruebas
   se borra después de 2 años por políticas de la empresa.
 end note

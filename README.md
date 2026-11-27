@@ -324,7 +324,7 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 
 ### 5.1. Diagramas de clases UML
 
-<img width="943" height="867" alt="image" src="https://github.com/user-attachments/assets/ab77cedc-a373-491a-89fb-4318ea595616" />
+ ![DiagramaUMLModeladoConceptual](./imagenes/ModeladoConceptualUML.svg)
 
 
 ### 5.2. Escenarios de prueba

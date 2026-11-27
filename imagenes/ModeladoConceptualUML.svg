@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1291px" preserveAspectRatio="none" style="width:1191px;height:1291px;" version="1.1" viewBox="0 0 1191 1291" width="1191px" zoomAndPan="magnify"><defs/><g><!--MD5=[86ee4928e11ae44af19095db83ee46b4]
+class TipoCentro--><rect codeLine="34" fill="#7DF1FF" height="88.652" id="TipoCentro" style="stroke:#000000;stroke-width:1.5;" width="103" x="602" y="44.46"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="103" x="602" y="44.46"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="43" x="632" y="62.2881">«enum»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="62" x="622.5" y="78.6322">TipoCentro</text><line style="stroke:#000000;stroke-width:1.5;" x1="603" x2="704" y1="87.1482" y2="87.1482"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="43" x="608" y="102.9071">Hospital</text><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="91" x="608" y="117.889">CentroMedicoDia</text><line style="stroke:#000000;stroke-width:1.5;" x1="603" x2="704" y1="125.112" y2="125.112"/><!--MD5=[ef07d3d2adbdbec5b78624a95ac91fd9]
+class EstadoCita--><rect codeLine="39" fill="#7DF1FF" height="103.6339" id="EstadoCita" style="stroke:#000000;stroke-width:1.5;" width="66" x="740.5" y="36.97"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="66" x="740.5" y="36.97"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="43" x="752" y="54.7981">«enum»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="60" x="743.5" y="71.1422">EstadoCita</text><line style="stroke:#000000;stroke-width:1.5;" x1="741.5" x2="805.5" y1="79.6582" y2="79.6582"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="53" x="746.5" y="95.4171">Pendiente</text><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="49" x="746.5" y="110.399">Realizada</text><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="53" x="746.5" y="125.3809">Cancelada</text><line style="stroke:#000000;stroke-width:1.5;" x1="741.5" x2="805.5" y1="132.6039" y2="132.6039"/><!--MD5=[8d08471c6b94e7212e3b5283fb3b9507]
+class Especialidad--><rect codeLine="45" fill="#7DF1FF" height="133.5977" id="Especialidad" style="stroke:#000000;stroke-width:1.5;" width="100" x="603.5" y="231.57"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="100" x="603.5" y="231.57"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="43" x="632" y="249.3981">«enum»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="70" x="618.5" y="265.7422">Especialidad</text><line style="stroke:#000000;stroke-width:1.5;" x1="604.5" x2="702.5" y1="274.2582" y2="274.2582"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="88" x="609.5" y="290.0171">MedicinaGeneral</text><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="61" x="609.5" y="304.999">Cardiologia</text><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="77" x="609.5" y="319.9809">Traumatologia</text><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="47" x="609.5" y="334.9628">Pediatria</text><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="72" x="609.5" y="349.9447">Dermatologia</text><line style="stroke:#000000;stroke-width:1.5;" x1="604.5" x2="702.5" y1="357.1677" y2="357.1677"/><!--MD5=[61a8bc6d5b3d6330fcf19100ad94fc25]
+class Centro--><rect codeLine="54" fill="#C0F8FF" height="118.6158" id="Centro" style="stroke:#000000;stroke-width:1.5;" width="114" x="860.5" y="494.16"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="114" x="860.5" y="494.16"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="896.5" y="511.9881">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="38" x="898.5" y="528.3322">Centro</text><line style="stroke:#000000;stroke-width:1.5;" x1="861.5" x2="973.5" y1="536.8482" y2="536.8482"/><ellipse cx="871.5" cy="547.8482" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="43" x="880.5" y="552.6071">Nombre</text><ellipse cx="871.5" cy="562.8301" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="50" x="880.5" y="567.589">Localidad</text><ellipse cx="871.5" cy="577.812" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="49" x="880.5" y="582.5709">Provincia</text><ellipse cx="871.5" cy="592.7939" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="88" x="880.5" y="597.5528">Tipo: TipoCentro</text><line style="stroke:#000000;stroke-width:1.5;" x1="861.5" x2="973.5" y1="604.7758" y2="604.7758"/><!--MD5=[35a64b983c79880384a2fd9b61f0c24b]
+class Usuario--><rect codeLine="61" fill="#C0F8FF" height="163.5614" id="Usuario" style="stroke:#000000;stroke-width:1.5;" width="115" x="231" y="7"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="115" x="231" y="7"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="267.5" y="24.8281">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="267.5" y="41.1722">Usuario</text><line style="stroke:#000000;stroke-width:1.5;" x1="232" x2="345" y1="49.6882" y2="49.6882"/><ellipse cx="242" cy="60.6882" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="43" x="251" y="65.4471">Nombre</text><ellipse cx="242" cy="75.6701" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="48" x="251" y="80.429">Apellidos</text><ellipse cx="242" cy="90.652" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="20" x="251" y="95.4109">DNI</text><ellipse cx="242" cy="105.6339" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="49" x="251" y="110.3928">Domicilio</text><ellipse cx="242" cy="120.6158" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="28" x="251" y="125.3747">Email</text><ellipse cx="242" cy="135.5977" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="60" x="251" y="140.3566">Contrasena</text><ellipse cx="242" cy="150.5796" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="89" x="251" y="155.3385">FechaNacimiento</text><line style="stroke:#000000;stroke-width:1.5;" x1="232" x2="345" y1="162.5614" y2="162.5614"/><!--MD5=[267282629f1778b9c75091f9d8fe6097]
+class Empleado--><rect codeLine="71" fill="#C0F8FF" height="73.6701" id="Empleado" style="stroke:#000000;stroke-width:1.5;" width="108" x="436.5" y="261.87"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="108" x="436.5" y="261.87"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="469.5" y="279.6981">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="54" x="463.5" y="296.0422">Empleado</text><line style="stroke:#000000;stroke-width:1.5;" x1="437.5" x2="543.5" y1="304.5582" y2="304.5582"/><ellipse cx="447.5" cy="315.5582" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="82" x="456.5" y="320.3171">CuentaBancaria</text><line style="stroke:#000000;stroke-width:1.5;" x1="437.5" x2="543.5" y1="327.5401" y2="327.5401"/><!--MD5=[5b0945d094f0812fdd8c9a06da7a670d]
+class Medico--><rect codeLine="75" fill="#C0F8FF" height="88.652" id="Medico" style="stroke:#000000;stroke-width:1.5;" width="160" x="617.5" y="509.16"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="160" x="617.5" y="509.16"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="676.5" y="526.9881">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="41" x="677" y="543.3322">Medico</text><line style="stroke:#000000;stroke-width:1.5;" x1="618.5" x2="776.5" y1="551.8482" y2="551.8482"/><ellipse cx="628.5" cy="562.8482" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="96" x="637.5" y="567.6071">NumeroColegiado</text><ellipse cx="628.5" cy="577.8301" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="134" x="637.5" y="582.589">Especialidad: Especialidad</text><line style="stroke:#000000;stroke-width:1.5;" x1="618.5" x2="776.5" y1="589.812" y2="589.812"/><!--MD5=[4a45be9707d73a43f51fd2f10f0a98fb]
+class Enfermero--><rect codeLine="80" fill="#C0F8FF" height="73.6701" id="Enfermero" style="stroke:#000000;stroke-width:1.5;" width="122" x="241.5" y="516.66"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="122" x="241.5" y="516.66"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="281.5" y="534.4881">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="60" x="272.5" y="550.8322">Enfermero</text><line style="stroke:#000000;stroke-width:1.5;" x1="242.5" x2="362.5" y1="559.3482" y2="559.3482"/><ellipse cx="252.5" cy="570.3482" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="96" x="261.5" y="575.1071">NumeroColegiado</text><line style="stroke:#000000;stroke-width:1.5;" x1="242.5" x2="362.5" y1="582.3301" y2="582.3301"/><!--MD5=[7bb95b5cb1c5d9061d1eedf13c97b467]
+class Administrativo--><rect codeLine="84" fill="#C0F8FF" height="58.6882" id="Administrativo" style="stroke:#000000;stroke-width:1.5;" width="87" x="447" y="524.16"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="87" x="447" y="524.16"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="469.5" y="541.9881">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="81" x="450" y="558.3322">Administrativo</text><line style="stroke:#000000;stroke-width:1.5;" x1="448" x2="533" y1="566.8482" y2="566.8482"/><line style="stroke:#000000;stroke-width:1.5;" x1="448" x2="533" y1="574.8482" y2="574.8482"/><!--MD5=[e58b328d98718587d2cf25b4c2010115]
+class Paciente--><rect codeLine="87" fill="#C0F8FF" height="178.5433" id="Paciente" style="stroke:#000000;stroke-width:1.5;" width="117" x="41" y="464.16"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="117" x="41" y="464.16"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="78.5" y="481.9881">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="48" x="75.5" y="498.3322">Paciente</text><line style="stroke:#000000;stroke-width:1.5;" x1="42" x2="157" y1="506.8482" y2="506.8482"/><ellipse cx="52" cy="517.8482" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="84" x="61" y="522.6071">FechaDefuncion</text><ellipse cx="52" cy="532.8301" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="91" x="61" y="537.589">CompaniaSeguro</text><ellipse cx="52" cy="547.812" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="74" x="61" y="552.5709">NumeroPoliza</text><ellipse cx="52" cy="562.7939" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="90" x="61" y="567.5528">GrupoSanguineo</text><ellipse cx="52" cy="577.7758" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="25" x="61" y="582.5347">Peso</text><ellipse cx="52" cy="592.7577" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="43" x="61" y="597.5166">Estatura</text><ellipse cx="52" cy="607.7396" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="39" x="61" y="612.4985">Genero</text><ellipse cx="52" cy="622.7214" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="42" x="61" y="627.4804">Alergias</text><line style="stroke:#000000;stroke-width:1.5;" x1="42" x2="157" y1="634.7033" y2="634.7033"/><!--MD5=[16003a07a0bea62686f087c07ad0d24b]
+class AtencionSanitaria--><rect codeLine="98" fill="#C0F8FF" height="73.6701" id="AtencionSanitaria" style="stroke:#000000;stroke-width:1.5;" width="101" x="468" y="761.16"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="101" x="468" y="761.16"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="497.5" y="778.9881">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="95" x="471" y="795.3322">AtencionSanitaria</text><line style="stroke:#000000;stroke-width:1.5;" x1="469" x2="568" y1="803.8482" y2="803.8482"/><ellipse cx="479" cy="814.8482" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="56" x="488" y="819.6071">FechaHora</text><line style="stroke:#000000;stroke-width:1.5;" x1="469" x2="568" y1="826.8301" y2="826.8301"/><!--MD5=[a0e26133449989a638b0b6a4b7a1b218]
+class Cita--><rect codeLine="102" fill="#C0F8FF" height="103.6339" id="Cita" style="stroke:#000000;stroke-width:1.5;" width="160" x="636.5" y="960.35"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="160" x="636.5" y="960.35"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="695.5" y="978.1781">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="22" x="705.5" y="994.5222">Cita</text><line style="stroke:#000000;stroke-width:1.5;" x1="637.5" x2="795.5" y1="1003.0382" y2="1003.0382"/><ellipse cx="647.5" cy="1014.0382" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="134" x="656.5" y="1018.7971">Especialidad: Especialidad</text><ellipse cx="647.5" cy="1029.0201" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="116" x="656.5" y="1033.779">EstadoCita: EstadoCita</text><ellipse cx="647.5" cy="1044.002" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="46" x="656.5" y="1048.7609">Consulta</text><line style="stroke:#000000;stroke-width:1.5;" x1="637.5" x2="795.5" y1="1055.9839" y2="1055.9839"/><!--MD5=[b5d54d6cfe21ce378faca51e12a5dc8b]
+class Ingreso--><rect codeLine="108" fill="#C0F8FF" height="103.6339" id="Ingreso" style="stroke:#000000;stroke-width:1.5;" width="125" x="907" y="960.35"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="125" x="907" y="960.35"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="948.5" y="978.1781">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="43" x="948" y="994.5222">Ingreso</text><line style="stroke:#000000;stroke-width:1.5;" x1="908" x2="1031" y1="1003.0382" y2="1003.0382"/><ellipse cx="918" cy="1014.0382" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="63" x="927" y="1018.7971">DiaHoraAlta</text><ellipse cx="918" cy="1029.0201" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="66" x="927" y="1033.779">Observacion</text><ellipse cx="918" cy="1044.002" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="99" x="927" y="1048.7609">NumeroHabitacion</text><line style="stroke:#000000;stroke-width:1.5;" x1="908" x2="1031" y1="1055.9839" y2="1055.9839"/><!--MD5=[f6357224041cc2d4c2b978653c847b49]
+class EnfermedadDiagnosticada--><rect codeLine="114" fill="#C0F8FF" height="73.6701" id="EnfermedadDiagnosticada" style="stroke:#000000;stroke-width:1.5;" width="155" x="7" y="975.66"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="155" x="7" y="975.66"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="63.5" y="993.4881">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="149" x="10" y="1009.8322">EnfermedadDiagnosticada</text><line style="stroke:#000000;stroke-width:1.5;" x1="8" x2="161" y1="1018.3482" y2="1018.3482"/><ellipse cx="18" cy="1029.3482" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="107" x="27" y="1034.1071">NombreEnfermedad</text><line style="stroke:#000000;stroke-width:1.5;" x1="8" x2="161" y1="1041.3301" y2="1041.3301"/><!--MD5=[fbb326e6af8ef3a5236027089150ba78]
+class Prueba--><rect codeLine="118" fill="#C0F8FF" height="118.6158" id="Prueba" style="stroke:#000000;stroke-width:1.5;" width="127" x="260" y="953.16"/><rect fill="#46BDC6" height="42.6882" style="stroke:#000000;stroke-width:1.5;" width="127" x="260" y="953.16"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="42" x="302.5" y="970.9881">«entity»</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="40" x="303.5" y="987.3322">Prueba</text><line style="stroke:#000000;stroke-width:1.5;" x1="261" x2="386" y1="995.8482" y2="995.8482"/><ellipse cx="271" cy="1006.8482" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="43" x="280" y="1011.6071">Nombre</text><ellipse cx="271" cy="1021.8301" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="56" x="280" y="1026.589">FechaHora</text><ellipse cx="271" cy="1036.812" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="52" x="280" y="1041.5709">Resultado</text><ellipse cx="271" cy="1051.7939" fill="none" rx="3" ry="3" style="stroke:#038048;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="101" x="280" y="1056.5528">Realizada : boolean</text><line style="stroke:#000000;stroke-width:1.5;" x1="261" x2="386" y1="1063.7758" y2="1063.7758"/><path d="M149.5,1195.58 L149.5,1240.992 A0,0 0 0 0 149.5,1240.992 L497.5,1240.992 A0,0 0 0 0 497.5,1240.992 L497.5,1205.58 L487.5,1195.58 L327.5,1195.58 L323.5,1071.11 L319.5,1195.58 L149.5,1195.58 A0,0 0 0 0 149.5,1195.58 " fill="#7DF1FF" style="stroke:#000000;stroke-width:1.0;"/><path d="M487.5,1195.58 L487.5,1205.58 L497.5,1205.58 L487.5,1195.58 " fill="#7DF1FF" style="stroke:#000000;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="291" x="155.5" y="1214.477">RN1: Si un paciente fallece, el historial de pruebas</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="327" x="155.5" y="1232.183">se borra después de 2 años por políticas de la empresa.</text><path d="M549,1152.16 L549,1284.3961 A0,0 0 0 0 549,1284.3961 L866,1284.3961 A0,0 0 0 0 866,1284.3961 L866,1162.16 L856,1152.16 L714.39,1152.16 L714.24,1064.41 L706.39,1152.16 L549,1152.16 A0,0 0 0 0 549,1152.16 " fill="#7DF1FF" style="stroke:#000000;stroke-width:1.0;"/><path d="M856,1152.16 L856,1162.16 L866,1162.16 L856,1152.16 " fill="#7DF1FF" style="stroke:#000000;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="268" x="555" y="1171.057">RN2: Un paciente puede tener como máximo</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="182" x="555" y="1188.763">tres citas en estado Pendiente.</text><line style="stroke:#000000;stroke-width:1.0;" x1="550" x2="865" y1="1192.572" y2="1192.572"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="244" x="555" y="1210.469">RN3: Antelación máxima de 3 meses para</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="206" x="555" y="1228.1751">una cita solicitada por un paciente.</text><line style="stroke:#000000;stroke-width:1.0;" x1="550" x2="865" y1="1235.9841" y2="1235.9841"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="275" x="555" y="1253.8811">RN4: Una cita de especialidad X solo puede ser</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="296" x="555" y="1271.5871">atendida por un médico de la misma especialidad.</text><path d="M901,1195.58 L901,1240.992 A0,0 0 0 0 901,1240.992 L1184,1240.992 A0,0 0 0 0 1184,1240.992 L1184,1205.58 L1174,1195.58 L1038.65,1195.58 L987.83,1064.41 L1030.65,1195.58 L901,1195.58 A0,0 0 0 0 901,1195.58 " fill="#7DF1FF" style="stroke:#000000;stroke-width:1.0;"/><path d="M1174,1195.58 L1174,1205.58 L1184,1205.58 L1174,1195.58 " fill="#7DF1FF" style="stroke:#000000;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="262" x="907" y="1214.477">RN5: Un ingreso solo puede realizarse en un</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="142" x="907" y="1232.183">Centro de tipo Hospital.</text><!--MD5=[b6506781bd8c67ff3948216d1f99c11b]
+reverse link Usuario to Paciente--><path codeLine="126" d="M247.27,190.64 C213.85,272.41 167.22,386.48 135.34,464.49 " fill="none" id="Usuario-backto-Paciente" style="stroke:#000000;stroke-width:1.0;"/><polygon fill="none" points="240.74,188.12,254.79,172.26,253.7,193.42,240.74,188.12" style="stroke:#000000;stroke-width:1.0;"/><!--MD5=[a68a41261e4ea69a651e7bd26785b337]
+reverse link Usuario to Empleado--><path codeLine="127" d="M361.35,164.65 C393.64,197.83 430.09,235.29 456.02,261.93 " fill="none" id="Usuario-backto-Empleado" style="stroke:#000000;stroke-width:1.0;"/><polygon fill="none" points="356.37,169.57,347.44,150.35,366.41,159.81,356.37,169.57" style="stroke:#000000;stroke-width:1.0;"/><!--MD5=[939b4e29cc08a5d0a39fc97e432f05cf]
+reverse link Empleado to Medico--><path codeLine="129" d="M532.98,351.25 C571.22,397.94 626.73,465.73 662.47,509.39 " fill="none" id="Empleado-backto-Medico" style="stroke:#000000;stroke-width:1.0;"/><polygon fill="none" points="527.71,355.86,520.46,335.95,538.55,346.99,527.71,355.86" style="stroke:#000000;stroke-width:1.0;"/><!--MD5=[cbd63a8147cac6af648591af3d3bc93e]
+reverse link Empleado to Enfermero--><path codeLine="130" d="M451.46,351.86 C414.66,401.35 360.53,474.13 328.66,516.99 " fill="none" id="Empleado-backto-Enfermero" style="stroke:#000000;stroke-width:1.0;"/><polygon fill="none" points="445.71,347.87,463.26,336,456.94,356.22,445.71,347.87" style="stroke:#000000;stroke-width:1.0;"/><!--MD5=[6dbf4e4ac57de36f70aa7b97e7e1e6ba]
+reverse link Empleado to Administrativo--><path codeLine="131" d="M490.5,355.98 C490.5,408.36 490.5,484.04 490.5,524.38 " fill="none" id="Empleado-backto-Administrativo" style="stroke:#000000;stroke-width:1.0;"/><polygon fill="none" points="483.5,356.3,490.5,336.3,497.5,356.3,483.5,356.3" style="stroke:#000000;stroke-width:1.0;"/><!--MD5=[f73a73ecbc9ef89d6983e422503d2b4c]
+reverse link AtencionSanitaria to Cita--><path codeLine="133" d="M565.66,849.28 C596.87,882.77 637.64,926.53 668.93,960.11 " fill="none" id="AtencionSanitaria-backto-Cita" style="stroke:#000000;stroke-width:1.0;"/><polygon fill="none" points="560.74,854.27,552.23,834.86,570.98,844.72,560.74,854.27" style="stroke:#000000;stroke-width:1.0;"/><!--MD5=[2893216070b6170c26cff00eab2b4cd0]
+reverse link AtencionSanitaria to Ingreso--><path codeLine="134" d="M588.57,830.26 C661.79,863.34 771.72,913.2 813.5,933.16 C844.37,947.91 878.39,964.84 906.75,979.15 " fill="none" id="AtencionSanitaria-backto-Ingreso" style="stroke:#000000;stroke-width:1.0;"/><polygon fill="none" points="585.7,836.65,570.36,822.04,591.46,823.89,585.7,836.65" style="stroke:#000000;stroke-width:1.0;"/><!--MD5=[de3a2816c5ff463a9ec7286190299811]
+link Empleado to Centro--><path codeLine="138" d="M535.75,334.55 C551,345.34 568.47,356.61 585.5,365.16 C683.58,414.45 727.67,384.03 819.5,444.16 C839.94,457.55 858.9,476.19 874.58,494.22 " fill="none" id="Empleado-Centro" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="59" x="761.22" y="410.057">TrabajaEn</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="552.2344" y="347.0271">*</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="861.6324" y="482.482">1</text><!--MD5=[35ab7c0ccdb812b13b54d4bb2be11693]
+link Paciente to AtencionSanitaria--><path codeLine="141" d="M157.96,626.09 C170.74,639.17 184.85,651.9 199.5,662.16 C244.84,693.95 390.16,749.65 468.06,778.38 " fill="none" id="Paciente-AtencionSanitaria" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="39" x="297.18" y="707.057">Recibe</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="165.7305" y="640.3244">1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="439.9384" y="771.5465">0..*</text><!--MD5=[b7b7e6a35c3217a14666318f512ec446]
+link Medico to AtencionSanitaria--><path codeLine="142" d="M665.91,596.96 C631.38,643.73 576.71,717.8 544.55,761.38 " fill="none" id="Medico-AtencionSanitaria" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="46" x="592.97" y="707.057">Atiende</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="633.0311" y="619.9107">1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="527.7098" y="749.4645">0..*</text><!--MD5=[1c9df60f80cb9acecef97a2c80fdff38]
+link Enfermero to AtencionSanitaria--><path codeLine="143" d="M333.91,589.43 C374.86,635.4 446.08,715.36 487.05,761.36 " fill="none" id="Enfermero-AtencionSanitaria" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="35" x="437.2" y="707.057">Asiste</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="333.7143" y="612.0309">0..1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="458.8895" y="749.4405">0..*</text><!--MD5=[5286679b99eb9ed0d4c5126d95c428cd]
+link Administrativo to AtencionSanitaria--><path codeLine="144" d="M493.71,581.98 C498.83,626.27 508.81,712.76 514.42,761.35 " fill="none" id="Administrativo-AtencionSanitaria" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="53" x="508.83" y="707.057">Gestiona</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="465.0527" y="604.7964">0..1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="491.648" y="749.4286">0..*</text><!--MD5=[fe302a0209dbe01a44c4b1ace56aee05]
+link Centro to AtencionSanitaria--><path codeLine="145" d="M872.86,612.15 C857.32,629.76 838.89,648.15 819.5,662.16 C749.35,712.86 720.5,705.81 641.5,741.16 C617.55,751.88 591.01,763.84 568.74,773.91 " fill="none" id="Centro-AtencionSanitaria" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="70" x="769.28" y="707.057">SeRealizaEn</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="846.0023" y="629.8927">1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="575.399" y="749.4533">0..*</text><!--MD5=[92077ae5c0b79390291a6a289c29ec61]
+reverse link Paciente to EnfermedadDiagnosticada--><path codeLine="148" d="M96.15,656.32 C92.81,757.89 87.88,908.06 85.66,975.77 " fill="none" id="Paciente-backto-EnfermedadDiagnosticada" style="stroke:#000000;stroke-width:1.0;"/><polygon fill="#000000" points="96.57,643.52,92.3745,649.3849,96.1746,655.5135,100.3701,649.6485,96.57,643.52" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="87.5864" y="664.5445">1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="63.9196" y="963.8328">0..*</text><!--MD5=[66712e4c641c9fea7d7154a7155e033c]
+reverse link Paciente to Prueba--><path codeLine="149" d="M148.89,654.93 C193.76,746.48 258.39,878.33 295.13,953.29 " fill="none" id="Paciente-backto-Prueba" style="stroke:#000000;stroke-width:1.0;"/><polygon fill="#000000" points="143.22,643.37,142.2658,650.5177,148.4967,654.1476,149.4509,646.9999,143.22,643.37" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="148.1698" y="664.5445">1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="270.2138" y="941.561">0..*</text><!--MD5=[ab07ad832439ef149558c071a4bf07b8]
+link AtencionSanitaria to EnfermedadDiagnosticada--><path codeLine="151" d="M468.11,819.33 C407.87,844.47 304.44,889.04 218.5,933.16 C193,946.26 165.52,961.96 142.13,975.83 " fill="none" id="AtencionSanitaria-EnfermedadDiagnosticada" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="84" x="317.1" y="899.057">SeDiagnostica</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="452.8581" y="818.2464">1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="131.5072" y="963.9046">0..*</text><!--MD5=[5b33f886a9558247aeda9b14c317fc04]
+link AtencionSanitaria to Prueba--><path codeLine="152" d="M486.3,833.75 C456.44,866.29 411.47,915.3 376.35,953.57 " fill="none" id="AtencionSanitaria-Prueba" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="55" x="439.47" y="899.057">SeRealiza</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="457.5963" y="856.8474">0..1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="362.108" y="941.4579">0..*</text><!--MD5=[353f3e60d9c18b6f34a8227fc99c19ee]
+link Medico to Prueba--><path codeLine="154" d="M695.25,597.13 C689.89,659.99 671.76,777.82 610.5,854.16 C552.65,926.26 452.36,970.14 386.97,992.54 " fill="none" id="Medico-Prueba" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="42" x="668.61" y="803.057">Solicita</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="684.1531" y="619.3186">1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="394.3734" y="975.0486">0..*</text><!--MD5=[cf89a2a28b7feec7f278d361245fb63c]
+link Enfermero to Prueba--><path codeLine="155" d="M304.13,589.64 C307.74,668.18 316.43,857.35 320.84,953.28 " fill="none" id="Enfermero-Prueba" style="stroke:#000000;stroke-width:1.0;"/><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="41" x="317.11" y="803.057">Realiza</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="276.3878" y="612.4351">0..1</text><text fill="#73777E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="299.2179" y="941.5497">0..*</text><!--MD5=[7c8648be47cf3a733af2f8a4553c3c2f]
+link TipoCentro to EstadoCita--><!--MD5=[93511c2ab1fab2c36c5ab2904df7c464]
+link TipoCentro to Especialidad--><!--MD5=[3b27db9957780ba0895a0e6e8964a65b]
+@startuml
+
+hide circle
+skinparam shadowing false
+
+skinparam class {
+  BackgroundColor #c0f8ff
+  HeaderBackgroundColor #46bdc6
+  BorderColor #000000
+  FontColor #000000
+  AttributeFontColor #73777e
+  StereotypeFontColor #000000
+}
+
+skinparam enum {
+  BackgroundColor #7df1ff
+  HeaderBackgroundColor #46bdc6
+  BorderColor #000000
+  FontColor #000000
+  AttributeFontColor #73777e
+}
+
+skinparam note {
+  BackgroundColor #7df1ff
+  BorderColor #000000
+  FontColor #000000
+}
+
+skinparam arrow {
+  Color #000000
+  FontColor #73777e
+}
+
+
+enum TipoCentro <<enum>> {
+  Hospital
+  CentroMedicoDia
+}
+
+enum EstadoCita <<enum>> {
+  Pendiente
+  Realizada
+  Cancelada
+}
+
+enum Especialidad <<enum>> {
+  MedicinaGeneral
+  Cardiologia
+  Traumatologia
+  Pediatria
+  Dermatologia
+}
+
+
+class Centro <<entity>> {
+  + Nombre
+  + Localidad
+  + Provincia
+  + Tipo: TipoCentro
+}
+
+abstract class Usuario <<entity>> {
+  + Nombre
+  + Apellidos
+  + DNI
+  + Domicilio
+  + Email
+  + Contrasena
+  + FechaNacimiento
+}
+
+abstract class Empleado <<entity>> {
+  + CuentaBancaria
+}
+
+class Medico <<entity>> {
+  + NumeroColegiado
+  + Especialidad: Especialidad
+}
+
+class Enfermero <<entity>> {
+  + NumeroColegiado
+}
+
+class Administrativo <<entity>> {
+}
+
+class Paciente <<entity>> {
+  + FechaDefuncion
+  + CompaniaSeguro
+  + NumeroPoliza
+  + GrupoSanguineo
+  + Peso
+  + Estatura
+  + Genero
+  + Alergias
+}
+
+abstract class AtencionSanitaria <<entity>> {
+  + FechaHora
+}
+
+class Cita <<entity>> {
+  + Especialidad: Especialidad
+  + EstadoCita: EstadoCita
+  + Consulta
+}
+
+class Ingreso <<entity>> {
+  + DiaHoraAlta
+  + Observacion
+  + NumeroHabitacion
+}
+
+class EnfermedadDiagnosticada <<entity>> {
+  + NombreEnfermedad
+}
+
+class Prueba <<entity>> {
+  + Nombre
+  + FechaHora
+  + Resultado
+  + Realizada : boolean
+}
+
+
+Usuario <|- - Paciente
+Usuario <|- - Empleado
+
+Empleado <|- - Medico
+Empleado <|-right- Enfermero
+Empleado <|- - Administrativo
+
+AtencionSanitaria <|- - Cita
+AtencionSanitaria <|- - Ingreso
+
+
+' Estructura laboral
+Empleado "*" - - "1" Centro : TrabajaEn
+
+' Atención sanitaria (Citas e Ingresos)
+Paciente "1" - - "0..*" AtencionSanitaria : Recibe
+Medico "1" - - "0..*" AtencionSanitaria : Atiende
+Enfermero "0..1" - - "0..*" AtencionSanitaria : Asiste
+Administrativo "0..1" - - "0..*" AtencionSanitaria : Gestiona
+Centro "1" - - "0..*" AtencionSanitaria : SeRealizaEn
+
+' Historial: Enfermedades y Pruebas
+Paciente "1" *-right- "0..*" EnfermedadDiagnosticada
+Paciente "1" *-down- "0..*" Prueba
+
+AtencionSanitaria "1" - - "0..*" EnfermedadDiagnosticada : SeDiagnostica
+AtencionSanitaria "0..1" - - "0..*" Prueba : SeRealiza
+
+Medico "1" - - "0..*" Prueba : Solicita
+Enfermero "0..1" - - "0..*" Prueba : Realiza
+
+
+
+note bottom of Prueba
+  RN1: Si un paciente fallece, el historial de pruebas
+  se borra después de 2 años por políticas de la empresa.
+end note
+
+note bottom of Cita
+  RN2: Un paciente puede tener como máximo
+  tres citas en estado Pendiente.
+  - -
+  RN3: Antelación máxima de 3 meses para
+  una cita solicitada por un paciente.
+  - -
+  RN4: Una cita de especialidad X solo puede ser
+  atendida por un médico de la misma especialidad.
+end note
+
+note bottom of Ingreso
+  RN5: Un ingreso solo puede realizarse en un
+  Centro de tipo Hospital.
+end note
+
+@enduml
+
+@startuml
+
+hide circle
+skinparam shadowing false
+
+skinparam class {
+  BackgroundColor #c0f8ff
+  HeaderBackgroundColor #46bdc6
+  BorderColor #000000
+  FontColor #000000
+  AttributeFontColor #73777e
+  StereotypeFontColor #000000
+}
+
+skinparam enum {
+  BackgroundColor #7df1ff
+  HeaderBackgroundColor #46bdc6
+  BorderColor #000000
+  FontColor #000000
+  AttributeFontColor #73777e
+}
+
+skinparam note {
+  BackgroundColor #7df1ff
+  BorderColor #000000
+  FontColor #000000
+}
+
+skinparam arrow {
+  Color #000000
+  FontColor #73777e
+}
+
+
+enum TipoCentro <<enum>> {
+  Hospital
+  CentroMedicoDia
+}
+
+enum EstadoCita <<enum>> {
+  Pendiente
+  Realizada
+  Cancelada
+}
+
+enum Especialidad <<enum>> {
+  MedicinaGeneral
+  Cardiologia
+  Traumatologia
+  Pediatria
+  Dermatologia
+}
+
+
+class Centro <<entity>> {
+  + Nombre
+  + Localidad
+  + Provincia
+  + Tipo: TipoCentro
+}
+
+abstract class Usuario <<entity>> {
+  + Nombre
+  + Apellidos
+  + DNI
+  + Domicilio
+  + Email
+  + Contrasena
+  + FechaNacimiento
+}
+
+abstract class Empleado <<entity>> {
+  + CuentaBancaria
+}
+
+class Medico <<entity>> {
+  + NumeroColegiado
+  + Especialidad: Especialidad
+}
+
+class Enfermero <<entity>> {
+  + NumeroColegiado
+}
+
+class Administrativo <<entity>> {
+}
+
+class Paciente <<entity>> {
+  + FechaDefuncion
+  + CompaniaSeguro
+  + NumeroPoliza
+  + GrupoSanguineo
+  + Peso
+  + Estatura
+  + Genero
+  + Alergias
+}
+
+abstract class AtencionSanitaria <<entity>> {
+  + FechaHora
+}
+
+class Cita <<entity>> {
+  + Especialidad: Especialidad
+  + EstadoCita: EstadoCita
+  + Consulta
+}
+
+class Ingreso <<entity>> {
+  + DiaHoraAlta
+  + Observacion
+  + NumeroHabitacion
+}
+
+class EnfermedadDiagnosticada <<entity>> {
+  + NombreEnfermedad
+}
+
+class Prueba <<entity>> {
+  + Nombre
+  + FechaHora
+  + Resultado
+  + Realizada : boolean
+}
+
+
+Usuario <|- - Paciente
+Usuario <|- - Empleado
+
+Empleado <|- - Medico
+Empleado <|-right- Enfermero
+Empleado <|- - Administrativo
+
+AtencionSanitaria <|- - Cita
+AtencionSanitaria <|- - Ingreso
+
+
+Empleado "*" - - "1" Centro : TrabajaEn
+
+Paciente "1" - - "0..*" AtencionSanitaria : Recibe
+Medico "1" - - "0..*" AtencionSanitaria : Atiende
+Enfermero "0..1" - - "0..*" AtencionSanitaria : Asiste
+Administrativo "0..1" - - "0..*" AtencionSanitaria : Gestiona
+Centro "1" - - "0..*" AtencionSanitaria : SeRealizaEn
+
+Paciente "1" *-right- "0..*" EnfermedadDiagnosticada
+Paciente "1" *-down- "0..*" Prueba
+
+AtencionSanitaria "1" - - "0..*" EnfermedadDiagnosticada : SeDiagnostica
+AtencionSanitaria "0..1" - - "0..*" Prueba : SeRealiza
+
+Medico "1" - - "0..*" Prueba : Solicita
+Enfermero "0..1" - - "0..*" Prueba : Realiza
+
+
+
+note bottom of Prueba
+  RN1: Si un paciente fallece, el historial de pruebas
+  se borra después de 2 años por políticas de la empresa.
+end note
+
+note bottom of Cita
+  RN2: Un paciente puede tener como máximo
+  tres citas en estado Pendiente.
+  - -
+  RN3: Antelación máxima de 3 meses para
+  una cita solicitada por un paciente.
+  - -
+  RN4: Una cita de especialidad X solo puede ser
+  atendida por un médico de la misma especialidad.
+end note
+
+note bottom of Ingreso
+  RN5: Un ingreso solo puede realizarse en un
+  Centro de tipo Hospital.
+end note
+
+@enduml
+
+PlantUML version 1.2021.00(Sun Jan 10 11:25:05 CET 2021)
+(MIT source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: es
+Country: ES
+--></g></svg>
