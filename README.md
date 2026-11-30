@@ -317,7 +317,7 @@ Como Administrativo
 quiero poder modificar las citas de un paciente
 para que los usuarios que tengan incidencias puedan ser atendidos. 
 
--- fin entregable 1 --
+<!-- -- fin entregable 1 -- -->
 
 
 ## 5. Modelo conceptual
@@ -356,7 +356,7 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 | RN-2  | X          | X          | X          |            |
 | ...   |            |            |            |            |
 
--- fin entregable 2 --
+<!-- -- fin entregable 2 -- -->
 
 ## 7. Modelo relacional en 3FN
 

@@ -152,8 +152,8 @@ Paciente "1" *-down- "0..*" Prueba
 AtencionSanitaria "1" -- "0..*" EnfermedadDiagnosticada : SeDiagnostica
 AtencionSanitaria "0..1" -- "0..*" Prueba : SeRealiza
 
-Medico "1" -- "0..*" Prueba : Solicita
-Enfermero "0..1" -- "0..*" Prueba : Realiza
+Medico "0..1" -- "0..*" Prueba : Solicita
+Enfermero "1" -- "0..*" Prueba : Realiza
 
 
 

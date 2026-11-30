@@ -31,10 +31,10 @@ reverse link Paciente to EnfermedadDiagnosticada--><path codeLine="148" d="M96.1
 reverse link Paciente to Prueba--><path codeLine="149" d="M148.89,654.93 C193.76,746.48 258.39,878.33 295.13,953.29 " fill="none" id="Paciente-backto-Prueba" style="stroke:#46BDC6;stroke-width:1.0;"/><polygon fill="#46BDC6" points="143.22,643.37,142.2658,650.5177,148.4967,654.1476,149.4509,646.9999,143.22,643.37" style="stroke:#46BDC6;stroke-width:1.0;"/><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="148.1698" y="664.5445">1</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="270.2138" y="941.561">0..*</text><!--MD5=[ab07ad832439ef149558c071a4bf07b8]
 link AtencionSanitaria to EnfermedadDiagnosticada--><path codeLine="151" d="M468.11,819.33 C407.87,844.47 304.44,889.04 218.5,933.16 C193,946.26 165.52,961.96 142.13,975.83 " fill="none" id="AtencionSanitaria-EnfermedadDiagnosticada" style="stroke:#46BDC6;stroke-width:1.0;"/><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="84" x="317.1" y="899.057">SeDiagnostica</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="452.8581" y="818.2464">1</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="131.5072" y="963.9046">0..*</text><!--MD5=[5b33f886a9558247aeda9b14c317fc04]
 link AtencionSanitaria to Prueba--><path codeLine="152" d="M486.3,833.75 C456.44,866.29 411.47,915.3 376.35,953.57 " fill="none" id="AtencionSanitaria-Prueba" style="stroke:#46BDC6;stroke-width:1.0;"/><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="55" x="439.47" y="899.057">SeRealiza</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="457.5963" y="856.8474">0..1</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="362.108" y="941.4579">0..*</text><!--MD5=[353f3e60d9c18b6f34a8227fc99c19ee]
-link Medico to Prueba--><path codeLine="154" d="M695.25,597.13 C689.89,659.99 671.76,777.82 610.5,854.16 C552.65,926.26 452.36,970.14 386.97,992.54 " fill="none" id="Medico-Prueba" style="stroke:#46BDC6;stroke-width:1.0;"/><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="42" x="668.61" y="803.057">Solicita</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="684.1531" y="619.3186">1</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="394.3734" y="975.0486">0..*</text><!--MD5=[cf89a2a28b7feec7f278d361245fb63c]
-link Enfermero to Prueba--><path codeLine="155" d="M304.13,589.64 C307.74,668.18 316.43,857.35 320.84,953.28 " fill="none" id="Enfermero-Prueba" style="stroke:#46BDC6;stroke-width:1.0;"/><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="41" x="317.11" y="803.057">Realiza</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="276.3878" y="612.4351">0..1</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="299.2179" y="941.5497">0..*</text><!--MD5=[7c8648be47cf3a733af2f8a4553c3c2f]
+link Medico to Prueba--><path codeLine="154" d="M695.25,597.13 C689.89,659.99 671.76,777.82 610.5,854.16 C552.65,926.26 452.36,970.14 386.97,992.54 " fill="none" id="Medico-Prueba" style="stroke:#46BDC6;stroke-width:1.0;"/><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="42" x="668.61" y="803.057">Solicita</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="666.5219" y="619.3186">0..1</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="394.3734" y="975.0486">0..*</text><!--MD5=[cf89a2a28b7feec7f278d361245fb63c]
+link Enfermero to Prueba--><path codeLine="155" d="M304.13,589.64 C307.74,668.18 316.43,857.35 320.84,953.28 " fill="none" id="Enfermero-Prueba" style="stroke:#46BDC6;stroke-width:1.0;"/><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="41" x="317.11" y="803.057">Realiza</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="295.4002" y="612.4351">1</text><text fill="#8E949E" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="20" x="299.2179" y="941.5497">0..*</text><!--MD5=[7c8648be47cf3a733af2f8a4553c3c2f]
 link TipoCentro to EstadoCita--><!--MD5=[93511c2ab1fab2c36c5ab2904df7c464]
-link TipoCentro to Especialidad--><!--MD5=[1b8b02b37146cdb734ef51ae950e7398]
+link TipoCentro to Especialidad--><!--MD5=[dc70d3e6caa7e1fc200fb55f6936f00c]
 @startuml
 
 hide circle
@@ -189,8 +189,8 @@ Paciente "1" *-down- "0..*" Prueba
 AtencionSanitaria "1" - - "0..*" EnfermedadDiagnosticada : SeDiagnostica
 AtencionSanitaria "0..1" - - "0..*" Prueba : SeRealiza
 
-Medico "1" - - "0..*" Prueba : Solicita
-Enfermero "0..1" - - "0..*" Prueba : Realiza
+Medico "0..1" - - "0..*" Prueba : Solicita
+Enfermero "1" - - "0..*" Prueba : Realiza
 
 
 
@@ -368,8 +368,8 @@ Paciente "1" *-down- "0..*" Prueba
 AtencionSanitaria "1" - - "0..*" EnfermedadDiagnosticada : SeDiagnostica
 AtencionSanitaria "0..1" - - "0..*" Prueba : SeRealiza
 
-Medico "1" - - "0..*" Prueba : Solicita
-Enfermero "0..1" - - "0..*" Prueba : Realiza
+Medico "0..1" - - "0..*" Prueba : Solicita
+Enfermero "1" - - "0..*" Prueba : Realiza
 
 
 
