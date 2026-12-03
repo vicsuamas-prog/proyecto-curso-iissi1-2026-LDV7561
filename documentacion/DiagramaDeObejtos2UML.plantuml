@@ -1,102 +1,130 @@
 @startuml
 
+hide circle
+skinparam shadowing false
 
-object "Médico" as medico {
-    Nombre = Manuel 
-    Apellidos = González López
-    DNI = 51284251H
-    Domicilio = C/ Poeta Abad 12
-    Email = manuelg.lopez@gmail.com
-    Contraseña = test.123A
-    Fecha Nacimiento = 12/05/1975
-    Cuenta Bancario = ES102928372829
-    NumeroColegiado = ME9787
-    Departamento = Medicina General    
+skinparam object {
+  BackgroundColor #c0f8ff
+  HeaderBackgroundColor #46bdc6
+  BorderColor #000000
+  FontColor #000000
+  AttributeFontColor #73777e
+  StereotypeFontColor #000000
 }
 
-
-object "Administrativo" as administrativo {
-    Nombre = Carmen
-    Apellidos = Navarro Gómez
-    DNI = 73920145L
-    Domicilio = C/ San Fernando 8, 1ºA
-    Email = carmen.navarro.admin@gmail.com
-    Contraseña = Admin2026.*
-    Fecha Nacimiento = 03/11/1982
-    Cuenta Bancaria = ES4521000418451234567890
+skinparam arrow {
+  Color #46bdc6
+  FontColor #8e949e
 }
 
-object "Paciente" as paciente {
-    Nombre = Carmen
-    Apellidos = Navarro Gómez
-    DNI = 73920145L
-    Domicilio = C/ San Fernando 8, 1ºA
-    Email = carmen.navarro.admin@gmail.com
-    Contraseña = Admin2026.*
-    Fecha Nacimiento = 03/11/1982
-    FechaDefunción = null
-    CompañiaSeguro = Sanitas
-    NumeroPoliza = POL-98234105
-    GrupoSanguineo = A+
-    Peso = 65 kg
-    Estatura = 1.68 m
-    Género = Femenino
-    Alergias = Penicilina
+object "medico : Medico" as medico {
+    Nombre = "Manuel"
+    Apellidos = "González López"
+    DNI = "51284251H"
+    Domicilio = "C/ Poeta Abad 12"
+    Email = "manuelg.lopez@gmail.com"
+    Contrasena = "test.123A"
+    FechaNacimiento = 12/05/1975
+    CuentaBancaria = "ES102928372829"
+    NumeroColegiado = "ME9787"
+    Especialidad = MedicinaGeneral
 }
 
-
-object "Centro" as centro {
-    Nombre = Hospital General SaludUS
-    Localidad = Sevilla
-    Provincia = Sevilla
+object "enfermero1 : Enfermero" as enfermero1 {
+    Nombre = "Lucía"
+    Apellidos = "Fernández Ruiz"
+    DNI = "48291034K"
+    Domicilio = "Avda. de la Constitución 45, 3ºB"
+    Email = "lucia.fernandez.enfermeria@gmail.com"
+    Contrasena = "Enfermeria.2024!"
+    FechaNacimiento = 24/09/1988
+    CuentaBancaria = "ES8430192847120938475612"
+    NumeroColegiado = "EN3412"
 }
 
+object "enfermero2 : Enfermero" as enfermero2 {
+    Nombre = "Carlos"
+    Apellidos = "Morales Prieto"
+    DNI = "31928475M"
+    Domicilio = "C/ Sierpes 19, 2ºA"
+    Email = "carlos.morales.enfermero@gmail.com"
+    Contrasena = "Enfermeria.2026?"
+    FechaNacimiento = 15/03/1991
+    CuentaBancaria = "ES9121000418459876543210"
+    NumeroColegiado = "EN5689"
+}
 
-object "Cita" as cita1 {
-    Fecha = 15/11/2026
-    Hora = 10:30
-    Departamento = Cardiología
+object "paciente : Paciente" as paciente {
+    Nombre = "Carmen"
+    Apellidos = "Navarro Gómez"
+    DNI = "73920145L"
+    Domicilio = "C/ San Fernando 8, 1ºA"
+    Email = "carmen.navarro@gmail.com"
+    Contrasena = "Pac2026.*"
+    FechaNacimiento = 03/11/1982
+    FechaDefuncion = null
+    CompaniaSeguro = "Sanitas"
+    NumeroPoliza = "POL-98234105"
+    GrupoSanguineo = "A+"
+    Peso = 65.0
+    Estatura = 1.68
+    Genero = "Femenino"
+    Alergias = "Penicilina"
+}
+
+object "centro : Centro" as centro {
+    Nombre = "Hospital General SaludUS"
+    Localidad = "Sevilla"
+    Provincia = "Sevilla"
+    Tipo = Hospital
+}
+
+object "cita1 : Cita" as cita1 {
+    FechaHora = 15/11/2026 10:30
+    Especialidad = MedicinaGeneral
     EstadoCita = Pendiente
+    Consulta = 104
 }
 
-object "Ingreso" as ingreso1 {
-    Fecha = 02/11/2026
-    Hora = 08:00
+object "ingreso1 : Ingreso" as ingreso1 {
+    FechaHora = 02/11/2026 08:00
     DiaHoraAlta = 05/11/2026 12:00
-    Observacion = Paciente en observación tras intervención quirúrgica.
+    Observacion = "Paciente en observación tras intervención quirúrgica."
+    NumeroHabitacion = 302
 }
 
-object "EnfermedadesDiagnosticadas" as enfermedad1 {
-    NombreEnfermedad = Diabetes Mellitus Tipo 2
+object "enfermedad1 : EnfermedadDiagnosticada" as enfermedad1 {
+    NombreEnfermedad = "Diabetes Mellitus Tipo 2"
 }
 
-object "PruebasRealizadas" as prueba1 {
-    Nombre = Analítica de Sangre Completa
+object "prueba1 : Prueba" as prueba1 {
+    Nombre = "Analítica de Sangre Completa"
     FechaHora = 28/10/2026 09:15
+    Resultado = "Glucosa basal elevada"
+    Realizada = true
 }
 
+medico -- centro : TrabajaEn
+enfermero1 -- centro : TrabajaEn
+enfermero2 -- centro : TrabajaEn
 
+paciente -- cita1 : Recibe
+medico -- cita1 : Atiende
+enfermero1 -- cita1 : Asiste
+centro -- cita1 : SeRealizaEn
 
-medico "*" -- "*" paciente : EsAtendido
-
-
-
-administrativo "*" -- "*" medico : Administra
-administrativo "*" -- "*" paciente : Administra
+paciente -- ingreso1 : Recibe
+medico -- ingreso1 : Atiende
+enfermero2 -- ingreso1 : Asiste
+centro -- ingreso1 : SeRealizaEn
 
 paciente *-- enfermedad1
 paciente *-- prueba1
 
+ingreso1 -- enfermedad1 : SeDiagnostica
+cita1 -- prueba1 : SeRealiza
 
-administrativo "*" -- "*" cita1 : Administra
-administrativo "*" -- "*" ingreso1 : Administra
-
-centro "*" -- "*" cita1 : SeRealizaEn
-centro "*" -- "*" ingreso1 : SeRealizaEn
-
-administrativo "*" -- "*" centro : PerteneceA
-medico "*" -- "*" centro : PerteneceA
-paciente "*" -- "*" centro : PerteneceA
-
+medico -- prueba1 : Solicita
+enfermero1 -- prueba1 : Realiza
 
 @enduml
