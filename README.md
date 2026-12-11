@@ -331,16 +331,16 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 
 ##### Diagrama de Objetos 1
 
-![DiagramaObjetos1](./imagenes/ModeladoObjetos1.svg)
+![DiagramaObjetos1](./imagenes/DiagramaObjetos1.svg)
 
 ##### Diagrama de Objetos 2
 
-![DiagramaObjetos2](./imagenes/ModeladoObjetos2.svg)
+![DiagramaObjetos2](./imagenes/DiagramaObjetos2.svg)
 
 
 ##### Diagrama de Objetos 3
 
-![DiagramaObjetos3](./imagenes/ModeladoObjetos3.svg)
+![DiagramaObjetos3](./imagenes/DiagramaObjetos3.svg)
 
 
 ## 6. Matrices de trazabilidad
