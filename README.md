@@ -345,17 +345,7 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 
 ## 6. Matrices de trazabilidad
 
-- Matriz de trazabilidad entre los elementos del modelo conceptual y los requisitos.
-
-|       | EntidadX   | AsociaciónX  | RestricciónX  | Entidad2 ...   | 
-|:------|:-----------|:-----------|:-----------|:-----------|
-| RI-1  | X          | X          | X          | X          |
-| RI-2  |            | X          |            | X          |
-| RF-1  |            | X          |            | X          |
-| RF-2  | X          |            | X          | X          |
-| RN-1  |            | X          |            |            |
-| RN-2  | X          | X          | X          |            |
-| ...   |            |            |            |            |
+poner tabla en proceso
 
 <!-- -- fin entregable 2 -- -->
 
@@ -363,39 +353,15 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 
 ![DiagramaModeladoRelacional](./imagenes/ModeladoRelacionla.svg)
 
+Justificación de la estrategia de transformación de jerarquías
 
-
-
-<!--COMENTARIO
-### 7.1.  Justificación de la estrategia de transformación de jerarquías
-
-- si se identificaron jerarquías en el MC.
+>Para pasar de modelado conceptual a modelado relacional hemos aplicado los conocimientos adquiridos en las clases tanto >teórica como practicas de la asignatura, así como el material del que disponemos en enseñanza virtual  en forma de >diapositivas relacionadas con la asignatura. Por otra parte, también hicimos uso de la librería de uml que se puede encontrar >en la web, esta librería es una guía de cómo usar el lenguaje uml en vsCode, que fue donde programamos el modelado conceptual, >que es el primer paso de todo esto. Cabe recalcar que antes de pasar al modelado relacional, primero revisamos en la matriz de >trazabilidad del modelado conceptual si cumple con las normas FN1, FN2, y FN3. Para transformar a modelado relacional, pasamos >entidades a relaciones, donde tendrán una primary key (en nuestro caso, por comodidad y facilidad, será una id enumerada con >autoincremento) además de foreign key y alternative key. Dejando esto practicamente hecho para los create table a la hora de >empezar la Base de Datos en el programa HeidiSQL
 
 
 ### 8. Matriz de trazabilidad MC/SQL (opcional):
 
-- Restricciones sobre el MC / Elementos del modelo tecnológico (SQL) (Triggers, checks, etc.)
-- Incluir Reglas de negocio — Constraints/Triggers en las matrices de trazabilidad para el entregable 3
+insertar tabla en proceso 
 
-|       | EntidadX   | AsociaciónX  | RestricciónX  | Entidad2 ...   | 
-|:-------|:-------|:-------|:-------|:-------|
-| TABLA-1 |        |        |        |        |
-| TABLA-2 |        |        |        |        |
-| TABLA-3 |        |        |        |        |
-| TABLA-4 |        |        |        |        |
-| TRIG-1 |        |        |        |        |
-| TRIG-2 | X      | X      |        | X      |
-| TRIG-3 |        | X      |        | X      |
-| TRIG-4 |        |        | X      |        |
-| CONST-1 |        |        |        |        |
-| CONST-2 | X      | X      |        | X      |
-| CONST-3 |        | X      |        | X      |
-| CONST-4 |        |        | X      |        |
-
-Se consideran todo tipo de constraints declarativas (aquellas definidas durante el CREATE TABLE).
--- fin entregable 3 --
-
--->
 ## Referencias
 
 - Logos realizados desde la herramienta Canva con el Pro que incluye la Universidad de Sevilla
