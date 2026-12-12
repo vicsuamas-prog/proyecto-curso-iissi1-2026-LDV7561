@@ -22,9 +22,9 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 
 ## 📖​ Glosario de términos
 
-- Ficha de datos personales: recopila toda la informacion personal y sanitaria de un usuario del sistema 
+- Ficha de datos personales: recopila toda la informacion personal y sanitaria de un usuario del sistema.
 
-- Historial Medico: conjunto de atenciones sanitarias a las que asiste un paciente a lo largo de su vida hasta la actualidad a menos que hayan pasado dos años desde su muerte o desde el abandono de nuestro grupo sanitario.
+- Historial Medico: conjunto de atenciones sanitarias, pruebas realizadas, datos de salud y enfermedades diagnosticadas de un paciente a lo largo de su vida hasta la actualidad a menos que hayan pasado dos años desde su muerte.
 
 - Prueba: es un procedimiento que busca obtener información sobre el estado de salud de una persona para diagnosticar, descartar, prevenir o vigilar una enfermedad.
 
@@ -176,7 +176,7 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 > - Comprobar que una vez realizada la cita conserva todos sus datos.
 > - Comprobar que la cita se agenda tanto para el personal sanitario como para el paciente.
 > - Comprobar que una vez pasada la cita, esta cambia de Pendiente a Realizada
-> - Comprobar que desde cualquiera de las partes la cita puede cancelarse y esta desaparece de la agenda de ambas partes.w
+> - Comprobar que desde cualquiera de las partes la cita puede cancelarse y esta desaparece de la agenda de ambas partes.
 
 #### R.I.02 Información sobre los Ingresos
 > 
@@ -312,9 +312,6 @@ Como Administrativo
 quiero poder modificar las citas de un paciente
 para que los usuarios que tengan incidencias puedan ser atendidos. 
 
-<!-- -- fin entregable 1 -- -->
-
-
 ## 📐 Modelo conceptual
 
 ### Diagramas de clases UML
@@ -341,8 +338,6 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 ## 🧮 Matrices de trazabilidad
 
 (matriz en directorio "Documentos", tabla demasiado extensa para incluir en el md)
-
-<!-- -- fin entregable 2 -- -->
 
 ## 📏 Modelo relacional en 3FN
 
