@@ -305,11 +305,7 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 >Máximo de un periodo de 3 meses de antelación para una cita asignada por parte de un cliente
 
 
-### 4.2. Mapa de historias de usuario (opcional)
-
---En Proceso--
-
-### 4.3. Requisitos no funcionales (opcional)
+### ❌ Requisitos no funcionales (opcional)
 
 **R.N.F. 01. Requisito No Funcional de Administrativo**
 Como Administrativo
@@ -319,14 +315,14 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 <!-- -- fin entregable 1 -- -->
 
 
-## 5. Modelo conceptual
+## 📐 Modelo conceptual
 
-### 5.1. Diagramas de clases UML
+### Diagramas de clases UML
 
  ![DiagramaUMLModeladoConceptual](./imagenes/ModeladoConceptualUML.svg) 
 
 
-### 5.2. Escenarios de prueba
+### ⚠️ Escenarios de prueba
 
 ##### Diagrama de Objetos 1
 
@@ -342,13 +338,13 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 ![DiagramaObjetos3](./imagenes/DiagramaObjetos3.svg)
 
 
-## 6. Matrices de trazabilidad
+## 🧮 Matrices de trazabilidad
 
 (matriz en directorio "Documentos", tabla demasiado extensa para incluir en el md)
 
 <!-- -- fin entregable 2 -- -->
 
-## 7. Modelo relacional en 3FN
+## 📏 Modelo relacional en 3FN
 
 ![DiagramaModeladoRelacional](./imagenes/ModeladoRelacionla.svg)
 
@@ -366,13 +362,13 @@ Justificación de la estrategia de transformación de jerarquías
 >documentación de MariaDB
 
 
-### 8. Matriz de trazabilidad MC/SQL (opcional):
+### 🧮 Matriz de trazabilidad MC/SQL (opcional):
 
 (matriz en directorio "Documentos", tabla demasiado extensa para incluir en el md)
 
 ## Referencias
 
-- Logos realizados desde la herramienta Canva con el Pro que incluye la Universidad de Sevilla
+- Logos realizados desde la herramienta Canva con el plan Pro que incluye la Universidad de Sevilla
 - Gráficos hecho a partir de tablas en Hojas de Cálculo de Google
 - Renombrar Foreign Keys en Modelado Relacional : https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/optimization-and-indexes/foreign-keys
 
