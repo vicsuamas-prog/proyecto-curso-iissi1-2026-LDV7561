@@ -1,6 +1,6 @@
 # Gestión del Grupo Sanitario Privado SanitUS
 
-> ### 👤​ Miembros del grupo L4 (FJO)
+> ### 👤​ Miembros del grupo L4 - Grupo 5 (FJO)
 >
 >Suárez Masero, Victor \
 >Jiménez Bermúdez, Francisco José \
