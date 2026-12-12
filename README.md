@@ -22,7 +22,12 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 
 ## 📖​ Glosario de términos
 
-- Términos específicos del dominio del problema, ordenados alfabéticamente. Se valorará la presencia de información multimedia.
+- Ficha de datos personales: recopila toda la informacion personal y sanitaria de un usuario del sistema 
+
+- Historial Medico: conjunto de atenciones sanitarias a las que asiste un paciente a lo largo de su vida hasta la actualidad a menos que hayan pasado dos años desde su muerte o desde el abandono de nuestro grupo sanitario.
+
+- Prueba: es un procedimiento que busca obtener información sobre el estado de salud de una persona para diagnosticar, descartar, prevenir o vigilar una enfermedad.
+
 
 ## 👁️​ Visión general del sistema
 
