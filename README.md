@@ -354,7 +354,16 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 
 Justificación de la estrategia de transformación de jerarquías
 
->Para pasar de modelado conceptual a modelado relacional hemos aplicado los conocimientos adquiridos en las clases tanto >teórica como practicas de la asignatura, así como el material del que disponemos en enseñanza virtual  en forma de >diapositivas relacionadas con la asignatura. Por otra parte, también hicimos uso de la librería de uml que se puede encontrar >en la web, esta librería es una guía de cómo usar el lenguaje uml en vsCode, que fue donde programamos el modelado conceptual, >que es el primer paso de todo esto. Cabe recalcar que antes de pasar al modelado relacional, primero revisamos en la matriz de >trazabilidad del modelado conceptual si cumple con las normas FN1, FN2, y FN3. Para transformar a modelado relacional, pasamos >entidades a relaciones, donde tendrán una primary key (en nuestro caso, por comodidad y facilidad, será una id enumerada con >autoincremento) además de foreign key y alternative key. Dejando esto practicamente hecho para los create table a la hora de >empezar la Base de Datos en el programa HeidiSQL
+>Para pasar de modelado conceptual a modelado relacional hemos aplicado los conocimientos adquiridos en las clases tanto
+>teórica como practicas de la asignatura, así como el material del que disponemos en enseñanza virtual  en forma de 
+>diapositivas relacionadas con la asignatura. Por otra parte, también hicimos uso de la librería de uml que se puede encontrar 
+>en la web, esta librería es una guía de cómo usar el lenguaje uml en vsCode, que fue donde programamos el modelado conceptual, 
+>que es el primer paso de todo esto. Cabe recalcar que antes de pasar al modelado relacional, primero revisamos en la matriz de 
+>trazabilidad del modelado conceptual si cumple con las normas FN1, FN2, y FN3. Para transformar a modelado relacional, pasamos 
+>entidades a relaciones, donde tendrán una primary key (en nuestro caso, por comodidad y facilidad, será una id enumerada con 
+>autoincremento) además de foreign key y alternative key. Dejando esto practicamente hecho para los create table a la hora de 
+>empezar la Base de Datos en el programa HeidiSQL. Hemos usado un evento para aplicar la regla de negocio 01 buscando en la 
+>documentación de MariaDB
 
 
 ### 8. Matriz de trazabilidad MC/SQL (opcional):
@@ -366,5 +375,7 @@ Justificación de la estrategia de transformación de jerarquías
 - Logos realizados desde la herramienta Canva con el Pro que incluye la Universidad de Sevilla
 - Gráficos hecho a partir de tablas en Hojas de Cálculo de Google
 - Renombrar Foreign Keys en Modelado Relacional : https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/optimization-and-indexes/foreign-keys
+
+![LogoSanitUSredondo](./imagenes/LogoSanitUSRedondo.svg)
 
 
