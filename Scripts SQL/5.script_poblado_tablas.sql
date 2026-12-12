@@ -1,6 +1,5 @@
 USE SanitUSbd;
 
--- 1. POBLADO DE TABLAS MAESTRAS (CENTROS Y USUARIOS)
 
 INSERT INTO Centros (centroId, nombre, localidad, provincia, tipoCentro) VALUES
 (1, 'Hospital SanitUS Sevilla Central', 'Sevilla', 'Sevilla', 'Hospital'),
@@ -28,7 +27,6 @@ INSERT INTO Usuarios (usuarioId, nombre, apellidos, dni, domicilio, email, contr
 (11, 'Manuel', 'Martín Muñoz', '12121212L', 'Av. Reina Mercedes 5, Sevilla', 'mmartin@gmail.com', 'pac1234', '1950-06-18'), -- Fallecido > 2 años (para probar procedimiento RN1)
 (12, 'Carmen', 'Hernández Alonso', '13131313M', 'Calle Larios 4, Málaga', 'chernandez@gmail.com', 'pac1234', '1970-10-30'); -- Fallecida < 2 años (no debe borrarse aún)
 
--- 2. JERARQUÍA DE EMPLEADOS Y PACIENTES
 
 INSERT INTO Empleados (usuarioId, centroId, cuentaBancaria) VALUES
 (1, 1, 'ES9121000418450200051332'),
@@ -59,30 +57,17 @@ INSERT INTO Pacientes (usuarioId, fechaDefuncion, companiaSeguro, numeroPoliza, 
 (11, '2023-05-10', 'Mapfre', 4007712, 'AB+', 76.2, 1.72, 'Masculino', 'Ninguna'),
 (12, '2026-01-15', 'DKV', 5009981, 'O+', 68.0, 1.65, 'Femenino', 'Ibuprofeno');
 
--- 3. ATENCIONES SANITARIAS (BASE PARA CITAS E INGRESOS)
-
--- Nota: Se usan fechas dinámicas con DATE_ADD(NOW(), ...) para que las pruebas
--- relativas a los 3 meses (RN3) funcionen sin importar el día que se ejecute.
 
 INSERT INTO AtencionesSanitarias (atencionSanitariaId, fechaHora, medicoId, enfermeroId, pacienteId, administrativoId, centroId) VALUES
--- 3 Citas PENDIENTES para el Paciente 8 (Alcanza el límite exacto de 3 citas de la RN2)
 (1, DATE_ADD(NOW(), INTERVAL 5 DAY),  1, 4, 8, 6, 1),
 (2, DATE_ADD(NOW(), INTERVAL 15 DAY), 2, NULL, 8, 6, 2),
 (3, DATE_ADD(NOW(), INTERVAL 40 DAY), 3, 5, 8, 7, 3),
-
--- Cita REALIZADA y Cita CANCELADA para el Paciente 8 (No cuentan para el límite de 3 pendientes)
 (4, '2025-11-10 10:00:00', 1, 4, 8, 6, 1),
 (5, '2025-12-01 12:30:00', 2, NULL, 8, 6, 2),
-
--- Atenciones para INGRESOS válidos (en Centros tipo 'Hospital': centroId 1 y 3)
 (6, '2026-02-10 08:30:00', 1, 4, 9, 6, 1),
 (7, '2026-03-01 16:00:00', 3, 5, 10, 7, 3),
-
--- Atenciones históricas de pacientes fallecidos (Paciente 11 y 12)
 (8, '2023-04-20 09:00:00', 1, 4, 11, 6, 1),
 (9, '2025-12-10 11:00:00', 2, 4, 12, 6, 2),
-
--- Atenciones preparadas específicamente para TESTEAR LOS TRIGGERS (IDs 10 al 14)
 (10, DATE_ADD(NOW(), INTERVAL 10 DAY), 1, 4, 8, 6, 1),  -- Para fallar Trigger 1 (4ª cita pendiente del paciente 8)
 (11, DATE_ADD(NOW(), INTERVAL 4 MONTH), 2, NULL, 9, 6, 2), -- Para fallar Trigger 2 (Antelación > 3 meses)
 (12, DATE_ADD(NOW(), INTERVAL 7 DAY),  1, 4, 9, 6, 1),  -- Para fallar Trigger 3 (Médico 1 es Cardiólogo, cita será de Dermatología)
@@ -105,7 +90,6 @@ INSERT INTO Ingresos (ingresoId, diaHoraAlta, observaciones, numeroHabitacion, a
 (1, '2026-02-15 12:00:00', 'Evolución favorable tras cateterismo. Alta domiciliaria.', 412, 6),
 (2, '2026-03-05 18:30:00', 'Postoperatorio de rodilla sin complicaciones.', 208, 7);
 
--- 5. ENFERMEDADES DIAGNOSTICADAS Y PRUEBAS
 
 INSERT INTO EnfermedadesDiagnosticadas (enfermedadDiagnosticadaId, nombreEnfermedad, pacienteId, atencionSanitariaId) VALUES
 (1, 'Arritmia sinusal leve', 8, 4),
@@ -121,44 +105,35 @@ INSERT INTO Pruebas (pruebaId, nombre, fechaHora, resultado, pacienteId, medicoI
 (5, 'Analítica Básica', '2025-12-10 11:20:00', 'Valores dentro de la normalidad.', 12, 2, 4, 9);   -- Se mantiene (< 2 años)
 
 
--- 6. BATERÍA DE PRUEBAS PARA TRIGGERS Y PROCEDIMIENTOS
+-- Pruebas (deberían fallar)
 
 /*
 -- PRUEBA TRIGGER 1 (max_citas_pendientes - RN2):
--- El paciente 8 ya tiene 3 citas en estado 'Pendiente' (atenciones 1, 2 y 3).
--- Debe fallar con: 'Límite de citas alcanzado'
 INSERT INTO Citas (especialidad, estadoCita, consulta, atencionSanitariaId)
 VALUES ('Cardiologia', 'Pendiente', 105, 10);
 */
 
 /*
 -- PRUEBA TRIGGER 2 (max_meses_espera_cita - RN3):
--- La atención 11 está programada a 4 meses vista (> 3 meses).
--- Debe fallar con: 'Límite de tiempo de espera'
 INSERT INTO Citas (especialidad, estadoCita, consulta, atencionSanitariaId)
 VALUES ('Medicina General', 'Pendiente', 202, 11);
 */
 
 /*
 -- PRUEBA TRIGGER 3 (especialista_x - RN4):
--- En la atención 12 el médico asignado es el ID 1 (Cardiologia), pero pedimos cita de 'Dermatologia'.
--- Debe fallar con: 'Especialidad errónea'
 INSERT INTO Citas (especialidad, estadoCita, consulta, atencionSanitariaId)
 VALUES ('Dermatologia', 'Pendiente', 301, 12);
 */
 
 /*
 -- PRUEBA TRIGGER 4 (regla_ingresos - RN5):
--- La atención 13 pertenece al Centro 2 ('CentroMedicoDia'), no a un 'Hospital'.
--- Debe fallar con: 'No se puede ingresar en donde no sea hospital'
 INSERT INTO Ingresos (diaHoraAlta, observaciones, numeroHabitacion, atencionSanitariaId)
 VALUES ('2026-04-15 10:00:00', 'Intento de ingreso en centro de día', 101, 13);
 */
 
 /*
--- PRUEBA PROCEDIMIENTO ALMACENADO (borrar_historial_paciente - RN1):
--- Debe eliminar las pruebas y enfermedades del paciente 11 (fallecido en 2023),
--- pero conservar las del paciente 12 (fallecido en 2026).
+-- PRUEBA PROCEDIMIENTO(borrar_historial_paciente - RN1):
+
 CALL borrar_historial_paciente();
 SELECT * FROM Pruebas;
 SELECT * FROM EnfermedadesDiagnosticadas;

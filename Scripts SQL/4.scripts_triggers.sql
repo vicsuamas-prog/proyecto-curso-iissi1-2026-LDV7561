@@ -51,20 +51,20 @@ BEGIN
     DECLARE v_medico INT;
     DECLARE v_especialidad_medico VARCHAR(64);
 
-    -- Paso 1: especialidad de la nueva cita que se va a crear
+    -- especialidad de la nueva cita que se va a crear
     SET v_especialidad_cita = NEW.especialidad;
 
-    -- Paso 2: obtener medicoId desde AtencionesSanitarias
+    -- obtener medicoId desde AtencionesSanitarias
     SELECT a.medicoId INTO v_medico
     FROM AtencionesSanitarias a
     WHERE a.atencionSanitariaId = NEW.atencionSanitariaId;
 
-    -- Paso 3: obtener la especialidad del médico
+    -- obtener la especialidad del médico
     SELECT m.especialidad INTO v_especialidad_medico
     FROM Medicos m
     WHERE m.usuarioId = v_medico;
 
-    -- Paso 4: comprobar que el médico tenga esa misma especialidad
+    -- comprobar que el médico tenga esa misma especialidad
     IF v_medico IS NULL
        OR v_especialidad_cita IS NULL
        OR v_especialidad_medico <> v_especialidad_cita THEN
