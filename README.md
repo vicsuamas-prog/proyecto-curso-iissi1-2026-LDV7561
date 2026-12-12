@@ -350,7 +350,7 @@ para que los usuarios que tengan incidencias puedan ser atendidos.
 
 ## 6. Matrices de trazabilidad
 
-poner tabla en proceso
+(matriz en directorio "Documentos", tabla demasiado extensa para incluir en el md)
 
 <!-- -- fin entregable 2 -- -->
 
@@ -365,7 +365,7 @@ Justificación de la estrategia de transformación de jerarquías
 
 ### 8. Matriz de trazabilidad MC/SQL (opcional):
 
-insertar tabla en proceso 
+(matriz en directorio "Documentos", tabla demasiado extensa para incluir en el md)
 
 ## Referencias
 
