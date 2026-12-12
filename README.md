@@ -61,18 +61,16 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 >**Prueba de aceptación**
 >- Teniendo algún historial en el sistema poder probar desde la interfaz del médico si puede buscar los historiales.
 >- Teniendo algún historial en el sistema poder probar desde la interfaz del médico si puede editar y acceder a los mismos.
->- Se debe aplicar la regla de negocio R.N.XX. 
 
 #### R.F.02. Solicitud de Pruebas a Enfermería
 >
 >Como Médico \
 >quiero poder solicitar que un enfermero realice una prueba a un determinado paciente \
 >para poder diagnosticar enfermedades y realizar un seguimiento del paciente.
->
+
 >**Prueba de aceptación**
 >- Mandar una prueba desde el interfaz del médico y que aparezca en el listado de pruebas rutinarias de enfermería.
 >- Comprobar que cuando una prueba se actualiza en enfermería, el médico pueda acceder a los resultados.
->- Se debe aplicar la regla de negocio R.N.XX.
  
 #### R.F.03. Vista del Cliente
 >
@@ -83,7 +81,7 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 >**Prueba de aceptación**
 >- Probar a cancelar una cita, que cambie de estado y desaparezca de la agenda del médico y del paciente
 >- Probar a agendar una cita, que permita elegir la fecha y el médico, y aparezca en la agenda del médico y del paciente
->- Se debe aplicar la regla de negocio R.N.XX.
+>- Se debe aplicar la regla de negocio R.N.02 y R.N.03.
 
 
 #### R.F.04. Acceso a Informes desde el lado Cliente
@@ -95,7 +93,7 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 >**Prueba de aceptación**
 >- Probar desde la interfaz del paciente a acceder al historial médico.
 >- Probar desde la interfaz del paciente que en dicho historial aparezcan las últimas citas agendadas, así como los últimos cambios del mismo.
->- Se debe aplicar la regla de negocio R.N.XX.
+>- Se debe aplicar la regla de negocio R.N.01.
 
 #### R.F.05. Modificación de Fichas Personales
 >
@@ -106,7 +104,6 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 >**Prueba de aceptación**
 >- Probar desde la interfaz del paciente a acceder al historial médico.
 >- Probar desde la interfaz del paciente que en dicho historial aparezcan las últimas citas agendadas, así como los últimos cambios del mismo.
->- Se debe aplicar la regla de negocio R.N.XX.
 
 #### R.F.06. Registro de Nuevos Usuarios
 >
@@ -116,7 +113,6 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 >
 >**Prueba de aceptación**
 >- Probar desde la interfaz del administrativo que se crea un nuevo perfil de usuario según el rol asignado
->- Se debe aplicar la regla de negocio R.N.XX.
 
 #### R.F.07. Agenda para Enfermeros
 >
@@ -127,7 +123,7 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 >**Prueba de aceptación**
 >- Probar desde la interfaz del enfermero que salga la agenda
 >- Probar desde la interfaz del enfermero que no se solapen tareas en la misma franja horaria
->- Se debe aplicar la regla de negocio R.N.XX.
+>- Se debe aplicar la regla de negocio R.N.02 y R.N.03.
 
 #### R.F.08. Agenda para Médicos
 >
@@ -138,7 +134,7 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 >**Prueba de aceptación**
 >- Probar desde la interfaz del médico que salga la agenda
 >- Probar desde la interfaz del médico que no se solapen las citas / visitas a ingresos en una misma franja horaria.
->- Se debe aplicar la regla de negocio R.N.XX.
+>- Se debe aplicar la regla de negocio R.N.02 y R.N.03.
 
 #### R.F.09. Recordatorio de Agenda
 >
@@ -148,17 +144,15 @@ Nos han contactado el grupo de hospitales privados **SanitUS**, debido a su cost
 >
 >**Prueba de aceptación**
 >- Probar desde la interfaz del paciente que llegue el recordatorio
->- Se debe aplicar la regla de negocio R.N.XX.
 
 #### R.F.10. Disponibilidad 24/7
 >
 >Como Dueño de la empresa \
 >quiero que la plataforma esté activa 24/7 \
 >para poder trabajar y ofrecer nuestros servicios en cualquier momento.
->
+
 >**Prueba de aceptación**
 >- Probar que el servidor esté activo en todo momento y soporte una gran carga de solicitudes.
->- Se debe aplicar la regla de negocio R.N.XX.
 
 
 #### ℹ️​ Requisitos de información
