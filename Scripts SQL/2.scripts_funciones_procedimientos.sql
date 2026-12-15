@@ -1,6 +1,8 @@
 DELIMITER //
 CREATE OR REPLACE PROCEDURE borrar_historial_paciente()
 BEGIN
+  
+--R.N.01. Eliminación periódica de historiales antiguos
 
 DELETE p
 FROM Pruebas p
