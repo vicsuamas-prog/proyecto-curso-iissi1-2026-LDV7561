@@ -1,5 +1,6 @@
 DELIMITER //
 
+    -- RN02
 CREATE OR REPLACE TRIGGER max_citas_pendientes
 BEFORE INSERT ON Citas
 FOR EACH ROW
@@ -24,7 +25,7 @@ SET MESSAGE_TEXT = 'Límite de citas alcanzado';
 END IF;
 
 END //
-
+--RN03
 CREATE OR REPLACE TRIGGER max_meses_espera_cita
 BEFORE INSERT ON Citas
 FOR EACH ROW
@@ -42,7 +43,7 @@ SET MESSAGE_TEXT = 'Límite de tiempo de espera';
 END IF;
 
 END //
-
+--RN04
 CREATE OR REPLACE TRIGGER especialista_x
 BEFORE INSERT ON Citas
 FOR EACH ROW
@@ -72,7 +73,7 @@ BEGIN
             SET MESSAGE_TEXT = 'Especialidad errónea';
     END IF;
 END //
-
+--RN05
 CREATE OR REPLACE TRIGGER regla_ingresos
 BEFORE INSERT ON Ingresos
 FOR EACH ROW
